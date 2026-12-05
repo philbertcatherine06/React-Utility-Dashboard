@@ -3,4 +3,6 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
+  // GitHub Pages lives under /React-Utility-Dashboard/; Vercel and local use /.
+  base: process.env.BASE_PATH || '/',
 })
