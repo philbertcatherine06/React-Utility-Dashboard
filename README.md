@@ -1,6 +1,6 @@
 # React Utility Dashboard
 
-One React app with two tools: a Counter and a Random Number Generator.
+One React app with three tools: a Counter, a Random Number Generator, and an OTP Generator.
 
 ## Run locally
 

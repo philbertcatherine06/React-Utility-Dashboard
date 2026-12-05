@@ -1,5 +1,5 @@
 .dashboard {
-  width: min(920px, 100%);
+  width: min(1100px, 100%);
   margin: 0 auto;
   padding: 2.5rem 1.25rem 3.5rem;
   display: grid;
@@ -48,6 +48,10 @@
   border-top: 5px solid #0f9d8a;
 }
 
+.card--otp {
+  border-top: 5px solid #ea580c;
+}
+
 .card h2,
 .card .value,
 .card .message {
@@ -71,7 +75,7 @@
 
 .message {
   margin: 0.75rem 0 0;
-  color: #b45309;
+  color: #2563eb;
   font-weight: 600;
 }
 
@@ -88,6 +92,18 @@
 
 .card--rng .value {
   grid-row: 2;
+}
+
+.card--otp .value {
+  grid-row: 2;
+  letter-spacing: 0.18em;
+}
+
+.card--otp .message {
+  grid-row: 3;
+  margin: 0.75rem 0 0;
+  color: #64748b;
+  font-weight: 500;
 }
 
 .card button {
@@ -110,6 +126,14 @@ button {
 
 .card--rng button {
   background: #0f9d8a;
+}
+
+.card--otp button {
+  background: #ea580c;
+}
+
+.card--otp button:disabled {
+  opacity: 0.6;
 }
 
 .btn-reset {
